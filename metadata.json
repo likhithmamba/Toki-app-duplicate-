@@ -1,0 +1,5 @@
+{
+  "name": "Toki Calendar AI Pro",
+  "description": "An intelligent calendar application that uses Gemini to parse natural language into structured events, helping you organize your schedule effortlessly. Features smart event creation, daily timeline views, and time management analytics.",
+  "requestFramePermissions": []
+}
